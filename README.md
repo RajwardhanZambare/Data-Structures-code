@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0128-longest-consecutive-sequence) |
+| [0135-candy](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0135-candy) |
 | [0137-single-number-ii](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0055-jump-game) |
+| [0135-candy](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0135-candy) |
 | [0435-non-overlapping-intervals](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0678-valid-parenthesis-string) |
