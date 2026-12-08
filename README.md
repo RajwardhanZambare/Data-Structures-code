@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0152-maximum-product-subarray) |
 | [0435-non-overlapping-intervals](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0678-valid-parenthesis-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0455-assign-cookies) |
 | [0678-valid-parenthesis-string](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0860-lemonade-change) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Sorting
@@ -210,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Enumeration
 |  |
 | ------- |
