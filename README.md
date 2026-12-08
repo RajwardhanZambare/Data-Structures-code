@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0073-set-matrix-zeroes) |
+| [0076-minimum-window-substring](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0141-linked-list-cycle) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0006-zigzag-conversion) |
 | [0022-generate-parentheses](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0076-minimum-window-substring](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0678-valid-parenthesis-string) |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0904-fruit-into-baskets) |
