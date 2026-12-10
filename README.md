@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0485-max-consecutive-ones) |
+| [0496-next-greater-element-i](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0704-binary-search) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0424-longest-repeating-character-replacement) |
+| [0496-next-greater-element-i](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0930-binary-subarrays-with-sum) |
@@ -339,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -379,4 +382,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0232-implement-queue-using-stacks) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/RajwardhanZambare/Data-Structures-code/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
